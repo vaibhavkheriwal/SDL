@@ -1,1 +1,5 @@
+.vscode/
+lib/
+SDL3/
 a.exe
+SDL3.dll
